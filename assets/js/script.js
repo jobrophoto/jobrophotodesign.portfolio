@@ -167,9 +167,9 @@
 
   /* ---- 5. Design: zoom covers + spreads -------------------------------- */
   /* Clicking a cover or spread opens the lightbox; arrows step through    */
-  /* the images of that publication only.                                  */
+  /* the images of that publication (or data-zoom-group) only.            */
   function initPubZoom() {
-    var pubs = Array.prototype.slice.call(document.querySelectorAll(".pub"));
+    var pubs = Array.prototype.slice.call(document.querySelectorAll(".pub, [data-zoom-group]"));
     var lb = document.querySelector(".lb");
     if (!pubs.length || !lb) return;
 
@@ -184,8 +184,8 @@
       cur = (k + imgs.length) % imgs.length;
       var img = imgs[cur];
       lbImg.style.backgroundImage = "url(" + img.getAttribute("src") + ")";
-      if (lbNo)    lbNo.textContent = img.closest(".pub-cover") ? "COVER" : "SPREAD " + String(cur).padStart(2, "0");
-      if (lbTitle) lbTitle.textContent = title;
+      if (lbNo)    lbNo.textContent = img.closest(".pub-cover") ? "COVER" : "SPREAD " + String(imgs[0].closest(".pub-cover") ? cur : cur + 1).padStart(2, "0");
+      if (lbTitle) lbTitle.textContent = img.getAttribute("data-title") || title;
       if (lbCat)   lbCat.textContent = String(cur + 1) + " / " + imgs.length;
     }
     function close() { lb.classList.remove("open"); }

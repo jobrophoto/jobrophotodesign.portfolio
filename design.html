@@ -75,7 +75,7 @@
         <div class="strip">
           <span class="lbl pk">EPUB PUBLICATIONS</span>
           <div class="bc"></div>
-          <span class="lbl">02 TITLES</span>
+          <span class="lbl">01 TITLE</span>
         </div>
 
         <!-- To fill a slot: replace the .ph placeholder with <img src="assets/images/design/your-file.jpg" alt="...">
@@ -135,35 +135,6 @@
               </div>
             </div>
           </div>
-
-          <div class="pub">
-            <div class="slot pub-cover ph">
-              <b>EPUB 02 — COVER</b><i>FIG.02</i>
-            </div>
-            <div style="display: flex; flex-direction: column; gap: 14px">
-              <div>
-                <span class="lbl pk">FIG.02 · SCHOOL PROJECT</span>
-                <div class="fB" style="font-size: 30px; margin-top: 8px">
-                  EPUB TITLE TWO
-                </div>
-                <p>
-                  Short description of the book — subject, page count, and what
-                  you designed. Edit this later.
-                </p>
-              </div>
-              <div class="pub-spreads">
-                <div class="spread pair ph"><b>SPREAD</b></div>
-                <div class="spread pair ph"><b>SPREAD</b></div>
-              </div>
-              <div class="dl-row">
-                <a class="btn-pk swipe" href="#" download
-                  >↓ READ / DOWNLOAD EPUB</a
-                >
-                <span class="chip">EPUB</span
-                ><span class="chip">EDITORIAL</span>
-              </div>
-            </div>
-          </div>
         </div>
 
         <!-- SPREAD WORK -->
@@ -173,7 +144,27 @@
           <span class="lbl">SELECTED</span>
         </div>
 
+        <p
+          style="
+            font: 400 11.5px/1.7 'Space Mono', monospace;
+            color: var(--dim);
+            margin: 18px 0 0;
+            max-width: 560px;
+          "
+        >
+          One article, two layouts: the same story designed two ways to explore
+          type, hierarchy, and image placement. Article text from
+          <a
+            class="pk"
+            href="https://photographylife.com/staying-motivated-in-photography"
+            target="_blank"
+            rel="noopener"
+            >Photography Life</a
+          >. Photographers credited on each image.
+        </p>
+
         <div
+          data-zoom-group
           style="
             display: flex;
             flex-direction: column;
@@ -181,14 +172,25 @@
             margin-top: 18px;
           "
         >
-          <div class="spread wide ph">
-            <b>WIDE SPREAD — DROP A TWO-PAGE LAYOUT</b>
+          <div class="spread wide" style="aspect-ratio: auto">
+            <img
+              src="assets/images/design/staying-motivated-spread-1.jpg"
+              width="2000"
+              height="1223"
+              loading="lazy"
+              data-title="STAYING MOTIVATED IN PHOTOGRAPHY"
+              alt="Magazine spread titled Staying Motivated in Photography: white article text on a black band above a row of bird, mountain, and photographer photos"
+            />
           </div>
-          <div class="spread wide ph">
-            <b>WIDE SPREAD — DROP A TWO-PAGE LAYOUT</b>
-          </div>
-          <div class="spread wide ph">
-            <b>WIDE SPREAD — DROP A TWO-PAGE LAYOUT</b>
+          <div class="spread wide" style="aspect-ratio: auto">
+            <img
+              src="assets/images/design/staying-motivated-spread-2.jpg"
+              width="2000"
+              height="1267"
+              loading="lazy"
+              data-title="STAYING MOTIVATED IN PHOTOGRAPHY"
+              alt="Alternate layout of the Staying Motivated in Photography spread: large framed bird photo and headline on the left, photo grid above serif article text on the right"
+            />
           </div>
         </div>
 
