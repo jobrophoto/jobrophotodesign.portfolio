@@ -1291,3 +1291,24 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+.case-row > div:not(.case-head) > p + p,
+.case-row > div:not(.case-head) > p + ul {
+  margin-top: 12px;
+}
+.case-row ul {
+  margin: 0;
+  padding-left: 18px;
+  font:
+    400 11.5px/1.8 "Space Mono",
+    monospace;
+  color: var(--dim);
+}
+.case-row li + li {
+  margin-top: 8px;
+}
+.case-row code {
+  font-family: "Space Mono", monospace;
+  color: var(--ink);
+  background: var(--fill);
+  padding: 1px 5px;
+}
