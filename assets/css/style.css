@@ -1176,6 +1176,13 @@ a:hover {
 .cover-grid .pub-cover {
   aspect-ratio: 2000/2588;
 }
+/* Row of two-page spreads; wraps on small screens */
+.spread-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
 .pub-spreads {
   display: grid;
   grid-template-columns: 1fr 1fr;
