@@ -1166,6 +1166,16 @@ a:hover {
   height: 100%;
   object-fit: cover;
 }
+/* Row of standalone covers (e.g. RR Auction); wraps on small screens */
+.cover-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.cover-grid .pub-cover {
+  aspect-ratio: 2000/2588;
+}
 .pub-spreads {
   display: grid;
   grid-template-columns: 1fr 1fr;
